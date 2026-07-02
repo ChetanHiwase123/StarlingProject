@@ -7,8 +7,8 @@ export class BasePage {
         this.page = page;
     }
 
-    async navigate(url: string) {
-        await this.page.goto(url);
+   async navigate(path: string) {
+        await this.page.goto(path);
     }
 
     async click(locator: Locator) {

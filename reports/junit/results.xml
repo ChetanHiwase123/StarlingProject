@@ -1,0 +1,848 @@
+<testsuites id="" name="" tests="15" failures="0" skipped="0" errors="15" time="538.1672560000001">
+<testsuite name="ui\login.spec.ts" timestamp="2026-07-02T20:36:45.626Z" hostname="chromium" tests="5" failures="0" skipped="0" time="334.006" errors="5">
+<testcase name="Login Module › Verify valid login" classname="ui\login.spec.ts" time="66.326">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-chromium\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [chromium] › ui\login.spec.ts:15:5 › Login Module › Verify valid login ───────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:16:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Verify-valid-login-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Verify-valid-login-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Verify-valid-login-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Verify-valid-login-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Verify-valid-login-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Invalid Password" classname="ui\login.spec.ts" time="66.334">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-chromium\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [chromium] › ui\login.spec.ts:29:9 › Login Module › Invalid Password ─────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Password-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Password-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Invalid-Password-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Password-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Invalid-Password-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Invalid Username" classname="ui\login.spec.ts" time="66.916">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-chromium\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [chromium] › ui\login.spec.ts:29:9 › Login Module › Invalid Username ─────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Username-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Username-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Invalid-Username-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Username-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Invalid-Username-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Empty Username" classname="ui\login.spec.ts" time="66.982">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-chromium\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [chromium] › ui\login.spec.ts:29:9 › Login Module › Empty Username ───────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Username-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Username-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Empty-Username-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Username-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Empty-Username-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Empty Password" classname="ui\login.spec.ts" time="67.448">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-chromium\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [chromium] › ui\login.spec.ts:29:9 › Login Module › Empty Password ───────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Password-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Password-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Empty-Password-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Password-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Empty-Password-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="ui\login.spec.ts" timestamp="2026-07-02T20:36:45.626Z" hostname="firefox" tests="5" failures="0" skipped="0" time="306.306" errors="5">
+<testcase name="Login Module › Verify valid login" classname="ui\login.spec.ts" time="61.601">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-firefox\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-firefox\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [firefox] › ui\login.spec.ts:15:5 › Login Module › Verify valid login ────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:16:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Verify-valid-login-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Verify-valid-login-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Verify-valid-login-firefox\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Verify-valid-login-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Verify-valid-login-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Invalid Password" classname="ui\login.spec.ts" time="61.06">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-firefox\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-firefox\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [firefox] › ui\login.spec.ts:29:9 › Login Module › Invalid Password ──────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Password-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Password-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Invalid-Password-firefox\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Password-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Invalid-Password-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Invalid Username" classname="ui\login.spec.ts" time="61.049">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-firefox\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-firefox\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [firefox] › ui\login.spec.ts:29:9 › Login Module › Invalid Username ──────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Username-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Username-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Invalid-Username-firefox\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Username-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Invalid-Username-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Empty Username" classname="ui\login.spec.ts" time="61.255">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-firefox\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-firefox\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [firefox] › ui\login.spec.ts:29:9 › Login Module › Empty Username ────────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Username-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Username-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Empty-Username-firefox\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Username-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Empty-Username-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Empty Password" classname="ui\login.spec.ts" time="61.341">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-firefox\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-firefox\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [firefox] › ui\login.spec.ts:29:9 › Login Module › Empty Password ────────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Password-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Password-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Empty-Password-firefox\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Password-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Empty-Password-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="ui\login.spec.ts" timestamp="2026-07-02T20:36:45.626Z" hostname="webkit" tests="5" failures="0" skipped="0" time="335.371" errors="5">
+<testcase name="Login Module › Verify valid login" classname="ui\login.spec.ts" time="67.182">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-webkit\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-webkit\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Verify-valid-login-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [webkit] › ui\login.spec.ts:15:5 › Login Module › Verify valid login ─────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:16:43
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Verify-valid-login-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Verify-valid-login-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Verify-valid-login-webkit\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Verify-valid-login-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Verify-valid-login-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Invalid Password" classname="ui\login.spec.ts" time="68.094">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-webkit\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-webkit\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Password-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [webkit] › ui\login.spec.ts:29:9 › Login Module › Invalid Password ───────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Password-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Password-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Invalid-Password-webkit\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Password-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Invalid-Password-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Invalid Username" classname="ui\login.spec.ts" time="66.729">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-webkit\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-webkit\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Invalid-Username-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [webkit] › ui\login.spec.ts:29:9 › Login Module › Invalid Username ───────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Username-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Username-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Invalid-Username-webkit\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Invalid-Username-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Invalid-Username-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Empty Username" classname="ui\login.spec.ts" time="67.639">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-webkit\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-webkit\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Username-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [webkit] › ui\login.spec.ts:29:9 › Login Module › Empty Username ─────────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Username-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Username-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Empty-Username-webkit\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Username-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Empty-Username-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Login Module › Empty Password" classname="ui\login.spec.ts" time="65.727">
+<system-out>
+<![CDATA[Opening Login Page
+Test Completed
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-webkit\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-webkit\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-webkit\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\ui-login-Login-Module-Empty-Password-webkit\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 60000ms exceeded." type="Error">
+<![CDATA[  [webkit] › ui\login.spec.ts:29:9 › Login Module › Empty Password ─────────────────────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    Error: locator.fill: Test timeout of 60000ms exceeded.
+    Call log:
+      - waiting for locator('input[name="username"]')
+
+
+       at ..\pages\LoginPage.ts:26
+
+      24 |     async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
+      25 |
+    > 26 |     await this.usernameInput.fill(USERNAME);
+         |                              ^
+      27 |
+      28 |     await this.passwordInput.fill(PASSWORD);
+      29 |
+        at LoginPage.login (C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\pages\LoginPage.ts:26:30)
+        at C:\Users\Dell\Desktop\PlaywrightProject\project\StarlingProject\tests\ui\login.spec.ts:30:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Password-webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Password-webkit\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\ui-login-Login-Module-Empty-Password-webkit\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\ui-login-Login-Module-Empty-Password-webkit\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\ui-login-Login-Module-Empty-Password-webkit\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>
