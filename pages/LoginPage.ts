@@ -16,15 +16,14 @@ export class LoginPage extends BasePage {
         this.loginButton = page.locator('button[type="submit"]');
     }
 
-    async login(username: string, password: string): Promise<DashboardPage> {
-        await this.usernameInput.fill(username);
-        await this.passwordInput.fill(password);
+    async login(USERNAME: string, PASSWORD: string): Promise<DashboardPage> {
 
-        await Promise.all([
-            this.page.waitForNavigation({ waitUntil: 'networkidle' }),
-            this.loginButton.click()
-        ]);
+    await this.usernameInput.fill(USERNAME);
 
-        return new DashboardPage(this.page);
-    }
+    await this.passwordInput.fill(PASSWORD);
+
+    await this.loginButton.click();
+
+    return new DashboardPage(this.page);
+}
 }

@@ -1,20 +1,15 @@
-import { test as base } from '@playwright/test';
+import { test as base, expect } from '@playwright/test';
 import { LoginPage } from '../pages/LoginPage';
-import { DashboardPage } from '../pages/DashboardPage';
 
-type MyFixtures = {
+type PageFixtures = {
     loginPage: LoginPage;
-    dashboardPage: DashboardPage;
 };
 
-export const test = base.extend<MyFixtures>({
+export const test = base.extend<PageFixtures>({
     loginPage: async ({ page }, use) => {
-        await use(new LoginPage(page));
-    },
-
-    dashboardPage: async ({ page }, use) => {
-        await use(new DashboardPage(page));
+        const loginPage = new LoginPage(page);
+        await use(loginPage);
     }
 });
 
-export { expect } from '@playwright/test';
+export { expect };
