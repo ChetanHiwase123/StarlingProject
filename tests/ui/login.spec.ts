@@ -8,11 +8,11 @@ test('User should login successfully', async ({ page }) => {
 
     await loginPage.navigate(`${ENV.BASE_URL}/auth/login`);
 
-    await loginPage.login(
+    const dashboardPage = await loginPage.login(
         ENV.USERNAME,
         ENV.PASSWORD
     );
 
-    await expect(page).toHaveURL(/dashboard/);
+    await dashboardPage.verifyDashboardLoaded();
 
 });

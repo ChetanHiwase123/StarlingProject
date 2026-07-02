@@ -2,7 +2,8 @@ import * as dotenv from 'dotenv';
 import * as path from 'path';
 
 dotenv.config({
-    path: path.resolve(__dirname, 'qa.env')
+    path: path.resolve(__dirname, 'qa.env'),
+    override: true
 });
 
 export const ENV = {

@@ -1,5 +1,6 @@
 import { Page, Locator } from '@playwright/test';
 import { BasePage } from './BasePage';
+import { DashboardPage } from './DashboardPage';
 
 export class LoginPage extends BasePage {
 
@@ -15,9 +16,15 @@ export class LoginPage extends BasePage {
         this.loginButton = page.locator('button[type="submit"]');
     }
 
-    async login(username: string, password: string) {
+    async login(username: string, password: string): Promise<DashboardPage> {
         await this.usernameInput.fill(username);
         await this.passwordInput.fill(password);
-        await this.loginButton.click();
+
+        await Promise.all([
+            this.page.waitForNavigation({ waitUntil: 'networkidle' }),
+            this.loginButton.click()
+        ]);
+
+        return new DashboardPage(this.page);
     }
 }
